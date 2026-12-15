@@ -2,7 +2,7 @@
 
 - **Snapshot date:** 15 December 2026 (week 2 of 10)
 - **Repository:** https://github.com/13adlet/lost-found-board
-- **Baseline:** branch main, tag baseline, commit [INSERT COMMIT HASH]
+- **Baseline:** branch main, tag baseline, commit 99e4765
 
 The hash is added to PRIOR_WORK.md in the first Pull Request after the baseline, because a commit cannot contain its own hash.
 
